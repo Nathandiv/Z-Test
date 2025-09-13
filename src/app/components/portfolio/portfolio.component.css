@@ -1,0 +1,72 @@
+/* Filter buttons */
+.filter-btn {
+  @apply rounded-lg font-medium transition-all duration-300 border-2;
+  border-color: #e5e7eb;
+  color: #6b7280;
+}
+
+.filter-btn:hover {
+  @apply border-primary-600 text-primary-600;
+}
+
+.filter-btn.active {
+  @apply bg-primary-600 text-white border-primary-600;
+}
+
+/* Portfolio item animations */
+.portfolio-item {
+  transition: all 0.3s ease;
+}
+
+.portfolio-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Overlay animations */
+.portfolio-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 0, 0, 0.4) 50%,
+    transparent 100%
+  );
+}
+
+/* Video containers */
+.video-container iframe {
+  pointer-events: auto !important;
+  z-index: 10 !important;
+}
+
+/* Stats section */
+.stats-item {
+  position: relative;
+}
+
+.stats-item::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 2px;
+  background: linear-gradient(to right, #dc2626, #b91c1c);
+}
+
+/* Filter animation */
+.filter-animation {
+  animation: filterFade 0.5s ease-in-out;
+}
+
+@keyframes filterFade {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,208 @@
+/* FAQ accordion */
+.faq-item {
+  @apply bg-white border border-dark-200 rounded-xl shadow-sm;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  @apply shadow-md;
+}
+
+.faq-question {
+  @apply w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary-600 focus:ring-opacity-50 rounded-xl transition-all duration-200;
+}
+
+.faq-question.active {
+  @apply bg-primary-50;
+}
+
+.faq-answer {
+  @apply overflow-hidden transition-all duration-300;
+}
+
+.faq-answer.open {
+  @apply max-h-96;
+}
+
+.faq-answer.closed {
+  @apply max-h-0;
+}
+
+.faq-content {
+  @apply px-6 pb-6;
+}
+
+/* Category sidebar */
+.category-sidebar {
+  @apply sticky top-8;
+}
+
+.category-nav {
+  @apply space-y-2;
+}
+
+.category-button {
+  @apply w-full text-left px-4 py-3 rounded-lg transition-all duration-200;
+}
+
+.category-button.active {
+  @apply bg-primary-600 text-white;
+}
+
+.category-button:not(.active) {
+  @apply bg-dark-100 text-dark-700 hover:bg-primary-50 hover:text-primary-600;
+}
+
+/* Contact card */
+.contact-card {
+  @apply mt-8 bg-dark-50 p-6 rounded-xl;
+}
+
+.contact-card h4 {
+  @apply font-bold text-dark-900 mb-3;
+}
+
+.contact-card p {
+  @apply text-dark-600 mb-4 text-sm;
+}
+
+/* Quick actions */
+.quick-action {
+  @apply bg-white p-6 rounded-xl shadow-sm text-center hover:shadow-lg transition-shadow;
+}
+
+.quick-action-icon {
+  @apply w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4;
+}
+
+.quick-action-icon svg {
+  @apply w-8 h-8 text-primary-600;
+}
+
+/* Popular questions */
+.popular-question {
+  @apply bg-dark-50 p-6 rounded-xl;
+}
+
+.popular-question h3 {
+  @apply font-bold text-dark-900 mb-2;
+}
+
+.popular-question p {
+  @apply text-dark-600 text-sm;
+}
+
+/* FAQ toggle animation */
+.faq-toggle {
+  @apply transform transition-transform duration-200;
+}
+
+.faq-toggle.open {
+  @apply rotate-45;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .category-sidebar {
+    @apply static;
+  }
+  
+  .faq-layout {
+    @apply flex-col;
+  }
+}
+
+@media (max-width: 768px) {
+  .category-nav {
+    @apply flex overflow-x-auto space-x-2 space-y-0 pb-4;
+  }
+  
+  .category-button {
+    @apply whitespace-nowrap px-6 py-2;
+  }
+  
+  .quick-actions {
+    @apply grid-cols-1;
+  }
+  
+  .popular-questions {
+    @apply grid-cols-1;
+  }
+}
+
+/* Animation delays */
+.faq-item:nth-child(odd) {
+  animation-delay: 0.1s;
+}
+
+.faq-item:nth-child(even) {
+  animation-delay: 0.2s;
+}
+
+.quick-action:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.quick-action:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.quick-action:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus states */
+.category-button:focus {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}
+
+.faq-question:focus {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}
+
+/* Hover effects */
+.faq-item:hover {
+  transform: translateY(-2px);
+}
+
+.quick-action:hover {
+  transform: translateY(-2px);
+}
+
+/* Loading states */
+.loading {
+  @apply opacity-50 pointer-events-none;
+}
+
+/* Search functionality (if added) */
+.search-box {
+  @apply w-full px-4 py-3 border border-dark-300 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-primary-600 transition-colors;
+}
+
+.search-results {
+  @apply mt-4 space-y-2;
+}
+
+.search-highlight {
+  @apply bg-yellow-200;
+}
+
+/* Breadcrumbs (if added) */
+.breadcrumbs {
+  @apply flex items-center space-x-2 text-sm text-dark-600 mb-6;
+}
+
+.breadcrumbs a {
+  @apply hover:text-primary-600 transition-colors;
+}
+
+.breadcrumbs span {
+  @apply text-dark-400;
+}

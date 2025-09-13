@@ -1,0 +1,45 @@
+/* Hero section enhancements */
+.hero-overlay {
+  background: linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(220,38,38,0.2) 100%);
+}
+
+/* Service cards hover effects */
+.service-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* Featured work hover effects */
+.work-card {
+  overflow: hidden;
+}
+
+.work-card:hover .work-image {
+  transform: scale(1.1);
+}
+
+.work-image {
+  transition: transform 0.7s ease;
+}
+
+/* Video containers */
+.video-container iframe {
+  pointer-events: auto !important;
+  z-index: 10 !important;
+}
+
+/* Testimonial section styling */
+blockquote {
+  position: relative;
+}
+
+blockquote::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(to right, #dc2626, #b91c1c);
+}
